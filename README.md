@@ -53,7 +53,7 @@ The largest break of the safety bound by the fuzzy follower was 2.1 m, on one tr
 Clone the repository into a folder named `AEV_Q1`, because the notebooks look for that name:
 
 ```bash
-git clone https://github.com/<username>/<repository>.git AEV_Q1
+git clone https://github.com/arshadmalikmu-max/fuzzy-cacc-ev-energy/.git AEV_Q1
 cd AEV_Q1
 pip install -r requirements.txt
 python paper/summary_table.py .     # prints the main results table
