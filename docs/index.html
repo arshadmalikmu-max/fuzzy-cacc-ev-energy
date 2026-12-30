@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy-Efficient Car Following for Electric Vehicles | Fuzzy Control under V2V Outages</title>
+<meta name="description" content="Code and results for an interpretable 27-rule fuzzy car-following controller that saves electric-vehicle battery energy when V2V messages drop, compared with ACC, CACC, MPC, PPO and neural networks.">
+<meta property="og:title" content="Energy-Efficient Car Following for Electric Vehicles">
+<meta property="og:description" content="Code and results for an interpretable 27-rule fuzzy car-following controller that saves electric-vehicle battery energy when V2V messages drop, compared with ACC, CACC, MPC, PPO and neural networks.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "Energy-Efficient Car Following for Electric Vehicles: Interpretable Fuzzy Control under V2V Outages",
+   "description": "Code and results for an interpretable 27-rule fuzzy car-following controller that saves electric-vehicle battery energy when V2V messages drop, compared with ACC, CACC, MPC, PPO and neural networks.",
+   "programmingLanguage": "Python",
+   "license": "https://opensource.org/license/mit",
+   "keywords": [
+    "energy-efficient car following",
+    "electric vehicle eco-driving",
+    "cooperative adaptive cruise control",
+    "fuzzy logic control",
+    "V2V communication loss",
+    "model predictive control",
+    "reinforcement learning",
+    "interpretable AI"
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Muhammad Arshad",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "The University of Lahore"
+     }
+    },
+    {
+     "@type": "Person",
+     "name": "Muhammad Ahmad Zia",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "The University of Lahore"
+     },
+     "url": "https://www.ahmadzia.com/",
+     "sameAs": [
+      "https://orcid.org/0000-0002-3208-6246"
+     ]
+    },
+    {
+     "@type": "Person",
+     "name": "Atif Ikram",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "The University of Lahore"
+     },
+     "sameAs": [
+      "https://orcid.org/0000-0003-0784-0558"
+     ]
+    },
+    {
+     "@type": "Person",
+     "name": "Muhammad Naeem",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "Mälardalen University"
+     }
+    },
+    {
+     "@type": "Person",
+     "name": "Imran Riaz Hasrat",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "The University of Lahore"
+     }
+    },
+    {
+     "@type": "Person",
+     "name": "Mouiad Fadeil Alawneh",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "Ajloun National University"
+     }
+    },
+    {
+     "@type": "Person",
+     "name": "Moad Imad Alshalout",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "Zarqa University"
+     }
+    },
+    {
+     "@type": "Person",
+     "name": "Asef Mohammad Ali Al Khateeb",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "Jerash University"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is an energy-efficient car-following controller?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It decides how a car accelerates and brakes behind another car so that it keeps a safe gap and wastes little battery energy. Most of the saving comes from easing off early instead of braking late, because energy that goes through regenerative braking comes back with losses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this different from adaptive cruise control (ACC) and cooperative adaptive cruise control (CACC)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ACC uses only its own radar. CACC adds the lead car's present motion over V2V. This controller also uses the lead car's planned speed for the next 10 s, and it lets the gap move inside a safety envelope that depends on road friction."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens when the V2V connection is lost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The rule input that carries the shared plan fades to zero and the same 27 rules go on as a radar-only follower. A safety filter becomes more careful as the plan runs out. With 10 s outages the controller still saved 2.21%, while the tuned CACC used 1.07% more energy than ACC."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is fuzzy control better than model predictive control (MPC) here?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In this test, yes. The fuzzy follower saved 1.45 percentage points more than an equally tuned preview MPC with ideal V2V, and 2.03 points more under 10 s outages. The MPC had no trip more than 0.5 m below the safety bound with ideal V2V, so it was slightly safer there."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do neural networks save more energy than fuzzy rules?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Slightly. A neural network with the same three inputs saved 0.71 points more with ideal V2V, and the same amount under 10 s outages. The fuzzy rules can be read one by one, the network cannot."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does road friction change EV energy use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Very little in this study. Savings changed by less than 0.3 points between dry road and snow. Friction matters for safety, because braking distances grow."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which dataset is used?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Real trips from the public Vehicle Energy Dataset (VED), and the UDDS, HWFET, US06 and WLTC drive cycles."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+body{margin:0;background:#fff;color:#1d2327;font:17px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:820px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .6em}h2{font-size:1.35rem;margin:2.2em 0 .5em}h3{font-size:1.05rem;margin:1.5em 0 .2em}p{margin:.4em 0 1em}
+a{color:#a84300}img{max-width:100%;height:auto}figure{margin:1.6em 0}figcaption{font-size:.88rem;color:#555}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,sans-serif}th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #ddd}th{border-bottom:2px solid #333}
+</style>
+</head>
+<body>
+<main>
+<h1>Energy-Efficient Car Following for Electric Vehicles: Interpretable Fuzzy Control under V2V Outages</h1>
+<p>A car-following controller with 27 readable rules saves battery energy in electric vehicles by using the speed plan that the car ahead shares over vehicle-to-vehicle (V2V) messages. On 200 real trips it used <strong>4.52% less battery energy</strong> than a tuned adaptive cruise control with an ideal link, and <strong>2.21% less</strong> when the link dropped for 10 s at a time.</p>
+<p id="repo"></p>
+<figure><img src="assets/fig1_methodology.png" alt="Flow of the method: calibrated energy model, car following with V2V, fuzzy control rules, training on real trips and final test"><figcaption>The five steps of the study.</figcaption></figure>
+<h2>Main results</h2>
+<p>Final test on 200 trips from 100 vehicles never used in design. Savings are against a tuned adaptive cruise control. No controller caused a collision.</p>
+<div class="t"><table><thead><tr><th>Controller</th><th>Saving, ideal V2V</th><th>Saving, 10 s outages</th><th>Trips more than 0.5 m below the safety bound (ideal / outages)</th></tr></thead><tbody>
+<tr><td>Tuned cooperative adaptive cruise control</td><td>0.51%</td><td>−1.07%</td><td>0% / 34.5%</td></tr>
+<tr><td>Model predictive control, tuned like the fuzzy follower</td><td>3.07%</td><td>0.17%</td><td>0% / 1.5%</td></tr>
+<tr><td>Model predictive control, tuned on drive cycles only</td><td>3.60%</td><td>1.26%</td><td>5% / 29.5%</td></tr>
+<tr><td>Deep reinforcement learning (PPO)</td><td>3.12%</td><td>1.74%</td><td>6.5% / 5.5%</td></tr>
+<tr><td>Neural network, six inputs</td><td>5.12%</td><td>2.51%</td><td>0.5% / 0%</td></tr>
+<tr><td>Neural network, three inputs</td><td>5.23%</td><td>2.20%</td><td>1% / 0%</td></tr>
+<tr><td><strong>Fuzzy follower (this work), 27 readable rules</strong></td><td>4.52%</td><td>2.21%</td><td>1% / 1%</td></tr>
+</tbody></table></div>
+<figure><img src="assets/fig4_final.png" alt="Energy saving per trip and share of trips below the safety bound for each controller"><figcaption>Energy saving and safety on the final test.</figcaption></figure>
+<p>The follower is simulated behind speed traces from real vehicles. It has not been tested on a real car.</p>
+<h2>The 27 rules</h2>
+<figure><img src="assets/fig6_rules.png" alt="Heat map of the 27 fuzzy rule outputs in metres per second squared"><figcaption>Every rule of the controller, as an acceleration command.</figcaption></figure>
+<h2>Frequently asked questions</h2>
+<h3>What is an energy-efficient car-following controller?</h3><p>It decides how a car accelerates and brakes behind another car so that it keeps a safe gap and wastes little battery energy. Most of the saving comes from easing off early instead of braking late, because energy that goes through regenerative braking comes back with losses.</p><h3>How is this different from adaptive cruise control (ACC) and cooperative adaptive cruise control (CACC)?</h3><p>ACC uses only its own radar. CACC adds the lead car&#x27;s present motion over V2V. This controller also uses the lead car&#x27;s planned speed for the next 10 s, and it lets the gap move inside a safety envelope that depends on road friction.</p><h3>What happens when the V2V connection is lost?</h3><p>The rule input that carries the shared plan fades to zero and the same 27 rules go on as a radar-only follower. A safety filter becomes more careful as the plan runs out. With 10 s outages the controller still saved 2.21%, while the tuned CACC used 1.07% more energy than ACC.</p><h3>Is fuzzy control better than model predictive control (MPC) here?</h3><p>In this test, yes. The fuzzy follower saved 1.45 percentage points more than an equally tuned preview MPC with ideal V2V, and 2.03 points more under 10 s outages. The MPC had no trip more than 0.5 m below the safety bound with ideal V2V, so it was slightly safer there.</p><h3>Do neural networks save more energy than fuzzy rules?</h3><p>Slightly. A neural network with the same three inputs saved 0.71 points more with ideal V2V, and the same amount under 10 s outages. The fuzzy rules can be read one by one, the network cannot.</p><h3>Does road friction change EV energy use?</h3><p>Very little in this study. Savings changed by less than 0.3 points between dry road and snow. Friction matters for safety, because braking distances grow.</p><h3>Which dataset is used?</h3><p>Real trips from the public Vehicle Energy Dataset (VED), and the UDDS, HWFET, US06 and WLTC drive cycles.</p>
+<h2>Authors and contributions</h2>
+<div class="t"><p>This is the joint work of a research group. Roles follow the CRediT taxonomy.</p>
+<table>
+<thead>
+<tr>
+<th>Author</th>
+<th>Affiliation</th>
+<th>Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muhammad Arshad</td>
+<td>The University of Lahore, Pakistan</td>
+<td>Conceptualization, methodology, investigation, validation, original draft</td>
+</tr>
+<tr>
+<td><a href="https://www.ahmadzia.com/">Muhammad Ahmad Zia</a> (<a href="https://www.ahmadzia.com/research/">research</a>, <a href="https://orcid.org/0000-0002-3208-6246">ORCID</a>)</td>
+<td>The University of Lahore, Pakistan</td>
+<td>Conceptualization, methodology, formal analysis, project administration, original draft</td>
+</tr>
+<tr>
+<td>Atif Ikram (<a href="https://orcid.org/0000-0003-0784-0558">ORCID</a>)</td>
+<td>The University of Lahore, Pakistan, and Universiti Malaysia Terengganu, Malaysia</td>
+<td>Methodology, software, investigation, data curation, review and editing</td>
+</tr>
+<tr>
+<td>Muhammad Naeem</td>
+<td>Mälardalen University, Sweden</td>
+<td>Supervision, formal analysis, validation, resources, review and editing</td>
+</tr>
+<tr>
+<td>Imran Riaz Hasrat</td>
+<td>The University of Lahore, Pakistan</td>
+<td>Software, data curation, visualization, project administration, review and editing</td>
+</tr>
+<tr>
+<td>Mouiad Fadeil Alawneh</td>
+<td>Ajloun National University, Jordan</td>
+<td>Data curation, resources, visualization, review and editing</td>
+</tr>
+<tr>
+<td>Moad Imad Alshalout</td>
+<td>Zarqa University, Jordan</td>
+<td>Software, investigation, visualization, review and editing</td>
+</tr>
+<tr>
+<td>Asef Mohammad Ali Al Khateeb</td>
+<td>Jerash University, Jordan</td>
+<td>Formal analysis, validation, resources, review and editing</td>
+</tr>
+</tbody>
+</table></div>
+</main>
+<script>
+// link to the repository, worked out from the address of this page
+var u=location.hostname.split('.')[0], r=location.pathname.split('/')[1];
+if(location.hostname.endsWith('.github.io')&&r){var a=document.createElement('a');a.href='https://github.com/'+u+'/'+r;a.textContent='Code, notebooks and data on GitHub';document.getElementById('repo').appendChild(a);}
+</script>
+</body>
+</html>
