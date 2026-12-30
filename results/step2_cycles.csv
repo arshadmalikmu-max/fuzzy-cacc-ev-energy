@@ -1,0 +1,5 @@
+cycle,duration_s,distance_km,mean_speed_kmh,max_speed_kmh
+UDDS,1369.0,11.99,31.51,91.25
+HWFET,765.0,16.51,77.58,96.4
+US06,600.0,12.89,77.2,129.23
+WLTC,1800.0,23.27,46.51,131.3

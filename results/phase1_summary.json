@@ -1,0 +1,123 @@
+{
+  "versions": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "numba": "0.68.1",
+      "fastsim": "3.1.0",
+      "py7zr": "1.1.4",
+      "eclipse-sumo": "1.29.0",
+      "traci": "1.29.0",
+      "scikit-fuzzy": "0.5.0",
+      "pymoo": "0.6.2",
+      "casadi": "3.8.2",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "FAILED: ModuleNotFoundError: No module named 'stable_baselines3'"
+    },
+    "sumo_binary": "Eclipse SUMO sumo 1.29.0"
+  },
+  "cycles": [
+    {
+      "cycle": "UDDS",
+      "duration_s": 1369.0,
+      "distance_km": 11.99,
+      "mean_speed_kmh": 31.51,
+      "max_speed_kmh": 91.25
+    },
+    {
+      "cycle": "HWFET",
+      "duration_s": 765.0,
+      "distance_km": 16.51,
+      "mean_speed_kmh": 77.58,
+      "max_speed_kmh": 96.4
+    },
+    {
+      "cycle": "US06",
+      "duration_s": 600.0,
+      "distance_km": 12.89,
+      "mean_speed_kmh": 77.2,
+      "max_speed_kmh": 129.23
+    },
+    {
+      "cycle": "WLTC",
+      "duration_s": 1800.0,
+      "distance_km": 23.27,
+      "mean_speed_kmh": 46.51,
+      "max_speed_kmh": 131.3
+    }
+  ],
+  "fastsim_crosscheck": [
+    {
+      "cycle": "UDDS",
+      "own_Wh_per_km": 92.63,
+      "fastsim_Wh_per_km": 99.62,
+      "diff_pct": -7.01
+    },
+    {
+      "cycle": "HWFET",
+      "own_Wh_per_km": 127.26,
+      "fastsim_Wh_per_km": 127.18,
+      "diff_pct": 0.06
+    },
+    {
+      "cycle": "US06",
+      "own_Wh_per_km": 175.57,
+      "fastsim_Wh_per_km": 175.02,
+      "diff_pct": 0.31
+    },
+    {
+      "cycle": "WLTC",
+      "own_Wh_per_km": 134.54,
+      "fastsim_Wh_per_km": 136.26,
+      "diff_pct": -1.26
+    }
+  ],
+  "fastsim_crosscheck_pass": true,
+  "ved": {
+    "rows": 476308,
+    "trips": 504,
+    "trips_used": 297,
+    "used_by_vehicle": {
+      "10": 121,
+      "455": 171,
+      "541": 5
+    }
+  },
+  "calibration": {
+    "params": {
+      "eta_drive": 0.9499999999999998,
+      "eta_regen": 0.45934668654353716,
+      "base_aux_W": 4.0400632007040783e-10,
+      "cold_aux_W_per_C": 57.165736090140506
+    },
+    "at_bound": [
+      "eta_drive",
+      "base_aux_W"
+    ]
+  },
+  "metrics": {
+    "train": {
+      "trips": 208,
+      "total_err_pct": -3.0372953397154845,
+      "total_err_uncalibrated_pct": -9.14588988993078,
+      "median_abs_err_pct": 10.673211171068461,
+      "p90_abs_err_pct": 30.311938593245724,
+      "measured_Wh_per_km": 168.54737687441576,
+      "model_Wh_per_km": 163.42809525139646
+    },
+    "test": {
+      "trips": 89,
+      "total_err_pct": -4.679224607183596,
+      "total_err_uncalibrated_pct": -4.286481900706962,
+      "median_abs_err_pct": 10.693149169886002,
+      "p90_abs_err_pct": 32.40206003405662,
+      "measured_Wh_per_km": 138.6811659774185,
+      "model_Wh_per_km": 132.19196273347399
+    }
+  },
+  "gate2_pass": true
+}

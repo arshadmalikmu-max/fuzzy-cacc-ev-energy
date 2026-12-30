@@ -1,0 +1,21 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "fastsim": "3.1.0",
+    "py7zr": "1.1.4",
+    "eclipse-sumo": "1.29.0",
+    "traci": "1.29.0",
+    "scikit-fuzzy": "0.5.0",
+    "pymoo": "0.6.2",
+    "casadi": "3.8.2",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "FAILED: ModuleNotFoundError: No module named 'stable_baselines3'"
+  },
+  "sumo_binary": "Eclipse SUMO sumo 1.29.0"
+}

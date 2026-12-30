@@ -1,0 +1,64 @@
+{
+  "params": {
+    "mass_kg": 1601.0,
+    "CdA_m2": 0.6583,
+    "Crr": 0.009,
+    "rot_factor": 1.05,
+    "regen_max_kW": 30.0,
+    "T_ref_C": 20.0,
+    "eta_drive": 0.9499999999999998,
+    "eta_regen": 0.45934668654353716,
+    "base_aux_W": 4.0400632007040783e-10,
+    "cold_aux_W_per_C": 57.165736090140506
+  },
+  "fitted": [
+    "eta_drive",
+    "eta_regen",
+    "base_aux_W",
+    "cold_aux_W_per_C"
+  ],
+  "bounds": {
+    "eta_drive": [
+      0.7,
+      0.95
+    ],
+    "eta_regen": [
+      0.4,
+      0.9
+    ],
+    "base_aux_W": [
+      0.0,
+      1500.0
+    ],
+    "cold_aux_W_per_C": [
+      0.0,
+      200.0
+    ]
+  },
+  "at_bound": [
+    "eta_drive",
+    "base_aux_W"
+  ],
+  "cut_day": 267.5848425886,
+  "metrics": {
+    "train": {
+      "trips": 208,
+      "total_err_pct": -3.0372953397154845,
+      "total_err_uncalibrated_pct": -9.14588988993078,
+      "median_abs_err_pct": 10.673211171068461,
+      "p90_abs_err_pct": 30.311938593245724,
+      "measured_Wh_per_km": 168.54737687441576,
+      "model_Wh_per_km": 163.42809525139646
+    },
+    "test": {
+      "trips": 89,
+      "total_err_pct": -4.679224607183596,
+      "total_err_uncalibrated_pct": -4.286481900706962,
+      "median_abs_err_pct": 10.693149169886002,
+      "p90_abs_err_pct": 32.40206003405662,
+      "measured_Wh_per_km": 138.6811659774185,
+      "model_Wh_per_km": 132.19196273347399
+    }
+  },
+  "gate2_pass": true
+}
