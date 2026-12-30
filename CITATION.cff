@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Interpretable Fuzzy Car Following for Energy-Efficient Electric Vehicles under V2V Outages: Code and Results"
+abstract: "Code, notebooks and result files for an interpretable 27-rule fuzzy car-following controller that saves electric-vehicle energy when V2V messages drop, compared with ACC, CACC, MPC, neural-network, PPO and dynamic-programming benchmarks."
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - family-names: Arshad
+    given-names: Muhammad
+    affiliation: "The University of Lahore, Pakistan"
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "The University of Lahore, Pakistan"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com/"
+  - family-names: Ikram
+    given-names: Atif
+    affiliation: "The University of Lahore, Pakistan; Universiti Malaysia Terengganu, Malaysia"
+    orcid: "https://orcid.org/0000-0003-0784-0558"
+  - family-names: Naeem
+    given-names: Muhammad
+    affiliation: "Mälardalen University, Sweden"
+  - family-names: Hasrat
+    given-names: Imran Riaz
+    affiliation: "The University of Lahore, Pakistan"
+  - family-names: Alawneh
+    given-names: Mouiad Fadeil
+    affiliation: "Ajloun National University, Jordan"
+  - family-names: Alshalout
+    given-names: Moad Imad
+    affiliation: "Zarqa University, Jordan"
+  - family-names: Al Khateeb
+    given-names: Asef Mohammad Ali
+    affiliation: "Jerash University, Jordan"
+keywords:
+  - electric vehicles
+  - eco-driving
+  - cooperative adaptive cruise control
+  - fuzzy logic control
+  - V2V communication
+  - model predictive control
+  - reinforcement learning
+  - energy efficiency
