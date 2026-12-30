@@ -1,0 +1,62 @@
+[
+  {
+    "time": "2026-12-19 09:15:25",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-19 09:19:03",
+    "step": "1 Files, code and real trips",
+    "status": "DONE",
+    "note": "16 test trips, 91.7 km"
+  },
+  {
+    "time": "2026-12-19 09:30:04",
+    "step": "2 Tuning on the wider grid",
+    "status": "DONE",
+    "note": "ACC {'h': 1.95, 'kp': 1.6, 'kv': 1.4}, CACC {'h': 1.95, 'kp': 0.4, 'kv': 0.35, 'kff': 0.6}, 29 s"
+  },
+  {
+    "time": "2026-12-19 09:35:32",
+    "step": "3 DP optimum",
+    "status": "DONE",
+    "note": "120 runs in 309 s, inside envelope: True"
+  },
+  {
+    "time": "2026-12-19 09:42:46",
+    "step": "4 Fuzzy follower trained",
+    "status": "DONE",
+    "note": "cost 0.97603; using reference rules from the test run"
+  },
+  {
+    "time": "2026-12-19 09:45:50",
+    "step": "5 Fast controllers",
+    "status": "DONE",
+    "note": "5616 rows"
+  },
+  {
+    "time": "2026-12-19 09:54:07",
+    "step": "6 Preview MPC",
+    "status": "DONE",
+    "note": "1064472 plans solved, 0 failed, 372 s"
+  },
+  {
+    "time": "2026-12-19 10:01:35",
+    "step": "7 Sensitivity",
+    "status": "DONE",
+    "note": "159 s"
+  },
+  {
+    "time": "2026-12-19 10:03:05",
+    "step": "8 Findings and gates",
+    "status": "DONE",
+    "note": "G1 PASS, G2 PASS, G3 PASS"
+  },
+  {
+    "time": "2026-12-19 10:03:43",
+    "step": "9 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

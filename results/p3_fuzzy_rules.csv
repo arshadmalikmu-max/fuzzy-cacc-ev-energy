@@ -1,0 +1,28 @@
+gap,speed_difference,trend,acceleration_m_s2
+near safety bound,lead slower,lead will slow,-2.035
+near safety bound,lead slower,lead holds,-2.821
+near safety bound,lead slower,lead will speed up,-1.82
+near safety bound,same speed,lead will slow,-1.926
+near safety bound,same speed,lead holds,-0.137
+near safety bound,same speed,lead will speed up,0.268
+near safety bound,lead faster,lead will slow,-0.467
+near safety bound,lead faster,lead holds,0.05
+near safety bound,lead faster,lead will speed up,1.27
+middle,lead slower,lead will slow,-2.456
+middle,lead slower,lead holds,-1.214
+middle,lead slower,lead will speed up,0.409
+middle,same speed,lead will slow,-2.317
+middle,same speed,lead holds,-0.199
+middle,same speed,lead will speed up,2.084
+middle,lead faster,lead will slow,1.036
+middle,lead faster,lead holds,1.83
+middle,lead faster,lead will speed up,2.496
+near upper bound,lead slower,lead will slow,-0.99
+near upper bound,lead slower,lead holds,-0.517
+near upper bound,lead slower,lead will speed up,0.239
+near upper bound,same speed,lead will slow,-0.086
+near upper bound,same speed,lead holds,0.389
+near upper bound,same speed,lead will speed up,-0.043
+near upper bound,lead faster,lead will slow,1.018
+near upper bound,lead faster,lead holds,2.495
+near upper bound,lead faster,lead will speed up,2.388

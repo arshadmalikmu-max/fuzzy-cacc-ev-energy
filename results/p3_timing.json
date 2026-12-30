@@ -1,0 +1,9 @@
+{
+  "mpc_solve_ms_median": 0.20350275030978082,
+  "mpc_solve_ms_p95_worst": 3.299973249750106,
+  "mpc_solves": 1064472,
+  "mpc_failed_solves": 0,
+  "mpc_total_s": 371.6891419887543,
+  "fuzzy_us_per_step": 0.07644686406487046,
+  "dp_total_s": 308.4438621997833
+}

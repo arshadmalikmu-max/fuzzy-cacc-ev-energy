@@ -1,0 +1,16 @@
+item,value,expected,tolerance,result
+leaf_rows,476308.0,476308.0,0.0,matches
+trips_10,121.0,121.0,0.0,matches
+Whkm_10,190.821,190.82,0.5,matches
+km_per_pct_10,0.911,0.911,0.01,matches
+trips_455,171.0,171.0,0.0,matches
+Whkm_455,143.758,143.76,0.5,matches
+km_per_pct_455,1.084,1.084,0.01,matches
+gate_total_10,3.451,3.45,0.3,matches
+gate_median_10,7.877,7.88,0.3,matches
+gate_total_455,3.877,3.88,0.3,matches
+gate_median_455,8.79,8.79,0.3,matches
+time_total_10,-5.212,-5.21,0.3,matches
+time_total_455,-4.263,-4.26,0.3,matches
+final_eta_drive_10,0.752,0.752,0.01,matches
+final_eta_drive_455,0.95,0.95,0.01,matches

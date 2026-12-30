@@ -1,0 +1,25 @@
+{
+  "run_by": "Muhammad Arshad",
+  "date": "2026-12-18 06:25:12",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "numba": "0.64.0"
+  },
+  "cars": {
+    "Leaf 10": {
+      "eta_drive": 0.7525,
+      "eta_regen": 0.7492,
+      "base_aux_W": 177.9074,
+      "cold_aux_W_per_C": 55.0277
+    },
+    "Leaf 455": {
+      "eta_drive": 0.95,
+      "eta_regen": 0.6262,
+      "base_aux_W": 32.7913,
+      "cold_aux_W_per_C": 55.9095
+    }
+  }
+}

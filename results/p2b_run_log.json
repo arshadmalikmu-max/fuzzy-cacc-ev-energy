@@ -1,0 +1,44 @@
+[
+  {
+    "time": "2026-12-19 06:08:02",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-19 06:08:40",
+    "step": "1 Load files and benchmark code",
+    "status": "DONE",
+    "note": "4 cycles, cars: Leaf 10, Leaf 455"
+  },
+  {
+    "time": "2026-12-19 06:09:51",
+    "step": "2 Tuning and reactive runs",
+    "status": "DONE",
+    "note": "valid settings: ACC 17/180, CACC 75/720"
+  },
+  {
+    "time": "2026-12-19 06:15:52",
+    "step": "3 DP optimum",
+    "status": "DONE",
+    "note": "24 runs in 99 s, inside envelope: True"
+  },
+  {
+    "time": "2026-12-19 06:24:25",
+    "step": "4 Preview MPC",
+    "status": "DONE",
+    "note": "849540 plans solved, 0 failed"
+  },
+  {
+    "time": "2026-12-19 06:36:45",
+    "step": "5 Findings and headroom gate",
+    "status": "PASS",
+    "note": "runs outside envelope: 15"
+  },
+  {
+    "time": "2026-12-19 06:39:46",
+    "step": "6 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

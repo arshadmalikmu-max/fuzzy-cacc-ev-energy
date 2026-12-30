@@ -1,0 +1,44 @@
+[
+  {
+    "time": "2026-12-18 06:24:27",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-18 06:25:12",
+    "step": "1 Load cycles and cars",
+    "status": "DONE",
+    "note": "4 cycles, cars: Leaf 10, Leaf 455"
+  },
+  {
+    "time": "2026-12-18 06:26:14",
+    "step": "2 Simulator written and tested",
+    "status": "PASS",
+    "note": "energy diff 0.000%, min gap 5.00 m"
+  },
+  {
+    "time": "2026-12-18 06:26:49",
+    "step": "3 Baseline grid",
+    "status": "DONE",
+    "note": "588 simulations, 0 collisions"
+  },
+  {
+    "time": "2026-12-18 06:28:14",
+    "step": "4 Headroom test",
+    "status": "DONE",
+    "note": "windows [0, 4, 8, 12, 20, 30] s"
+  },
+  {
+    "time": "2026-12-18 06:28:56",
+    "step": "5 Findings and direction gate",
+    "status": "PASS",
+    "note": "reactive CACC saving below 1.5%: True"
+  },
+  {
+    "time": "2026-12-18 06:29:37",
+    "step": "6 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

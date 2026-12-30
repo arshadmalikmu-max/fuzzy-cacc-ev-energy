@@ -1,0 +1,55 @@
+{
+  "Leaf 10": {
+    "F1_CACC_saving_vs_ACC_pct": {
+      "0.9": 0.995178170252764,
+      "0.5": 1.0061902704737835,
+      "0.3": 0.9704262799864805
+    },
+    "F2_worst_V2V_penalty_pct": {
+      "0.9": 0.816148901690239,
+      "0.5": 0.8245734614942934,
+      "0.3": 0.9252113017352404
+    },
+    "F2b_CACC_saving_left_at_worst_V2V_pct": {
+      "0.9": 0.18715140426890375,
+      "0.5": 0.1899135869219637,
+      "0.3": 0.05419347186867984
+    },
+    "F3_friction_effect_on_ACC_pct": -0.2418738450659208,
+    "F3b_regen_share_at_mu_0.3": 0.9904558182696483,
+    "F4_headroom_pct_gap_float_up_to_20m": {
+      "0.9": 4.652425752007494,
+      "0.5": 4.675922058363991,
+      "0.3": 4.633131788232037
+    }
+  },
+  "Leaf 455": {
+    "F1_CACC_saving_vs_ACC_pct": {
+      "0.9": 0.9968039511223048,
+      "0.5": 1.0066678640184845,
+      "0.3": 0.9819148142556466
+    },
+    "F2_worst_V2V_penalty_pct": {
+      "0.9": 0.7595364640674562,
+      "0.5": 0.767384008312666,
+      "0.3": 0.8790134130624239
+    },
+    "F2b_CACC_saving_left_at_worst_V2V_pct": {
+      "0.9": 0.24483857653888608,
+      "0.5": 0.24700886391112453,
+      "0.3": 0.1115325641153797
+    },
+    "F3_friction_effect_on_ACC_pct": -0.1776584209692067,
+    "F3b_regen_share_at_mu_0.3": 0.9913620632792606,
+    "F4_headroom_pct_gap_float_up_to_20m": {
+      "0.9": 4.445371531572862,
+      "0.5": 4.46875904177555,
+      "0.3": 4.490294454181698
+    }
+  },
+  "direction_gate": {
+    "rule": "headroom with perfect preview and gap float up to 20 m is at least 3% on both cars at every friction level",
+    "passed": true,
+    "reactive_CACC_saving_is_small": true
+  }
+}

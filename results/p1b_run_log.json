@@ -1,0 +1,44 @@
+[
+  {
+    "time": "2026-12-16 09:17:05",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-16 09:19:16",
+    "step": "1 Load Phase 1 files",
+    "status": "DONE",
+    "note": "476308 rows"
+  },
+  {
+    "time": "2026-12-16 09:19:56",
+    "step": "2 Trip table and car profile",
+    "status": "DONE",
+    "note": "292 trips used (121, 171)"
+  },
+  {
+    "time": "2026-12-16 09:28:38",
+    "step": "3 Per-car calibration and Gate 2",
+    "status": "PASS",
+    "note": "Leaf 10: total 3.45%, median 7.88%; Leaf 455: total 3.88%, median 8.79%"
+  },
+  {
+    "time": "2026-12-16 09:31:01",
+    "step": "4 Robustness checks",
+    "status": "DONE",
+    "note": "time split, temperature and length bands, figure"
+  },
+  {
+    "time": "2026-12-16 09:33:09",
+    "step": "5 Final parameters per car",
+    "status": "DONE",
+    "note": "Leaf 10 at bound: none; Leaf 455 at bound: eta_drive"
+  },
+  {
+    "time": "2026-12-16 09:33:46",
+    "step": "6 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

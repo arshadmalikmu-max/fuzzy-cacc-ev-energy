@@ -1,0 +1,36 @@
+{
+  "Leaf 10": {
+    "params": {
+      "mass_kg": 1601.0,
+      "CdA_m2": 0.6583,
+      "Crr": 0.009,
+      "rot_factor": 1.05,
+      "regen_max_kW": 30.0,
+      "T_ref_C": 20.0,
+      "eta_drive": 0.7524859259041106,
+      "eta_regen": 0.7492317745872993,
+      "base_aux_W": 177.90736227288718,
+      "cold_aux_W_per_C": 55.02772761103917
+    },
+    "at_bound": [],
+    "trips": 121
+  },
+  "Leaf 455": {
+    "params": {
+      "mass_kg": 1601.0,
+      "CdA_m2": 0.6583,
+      "Crr": 0.009,
+      "rot_factor": 1.05,
+      "regen_max_kW": 30.0,
+      "T_ref_C": 20.0,
+      "eta_drive": 0.9499999998253028,
+      "eta_regen": 0.6262174334508016,
+      "base_aux_W": 32.79129665677706,
+      "cold_aux_W_per_C": 55.90953246853769
+    },
+    "at_bound": [
+      "eta_drive"
+    ],
+    "trips": 171
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "rule": "per car, mean over 5 temperature-balanced seeds: |total error| <= 10% and median trip error <= 15%",
+  "cars": {
+    "Leaf 10": {
+      "mean_abs_total_err_pct": 3.451304923930512,
+      "mean_median_abs_err_pct": 7.876563032728081,
+      "worst_abs_total_err_pct": 6.026392490368304,
+      "worst_median_abs_err_pct": 10.286366856513224,
+      "seeds_passing": "5 of 5",
+      "passed": true
+    },
+    "Leaf 455": {
+      "mean_abs_total_err_pct": 3.87714022272218,
+      "mean_median_abs_err_pct": 8.789516121214756,
+      "worst_abs_total_err_pct": 7.745866041378902,
+      "worst_median_abs_err_pct": 11.208508789826265,
+      "seeds_passing": "5 of 5",
+      "passed": true
+    }
+  },
+  "passed": true
+}

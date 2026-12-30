@@ -1,0 +1,29 @@
+{
+  "default_ACC_inside_envelope": false,
+  "default_ACC_worst_safety_break_m": 2.520339150399373,
+  "ACC": {
+    "settings": {
+      "h": 1.9,
+      "kp": 0.8,
+      "kv": 1.0
+    },
+    "energy_vs_default_ACC_pct": -1.2501941642713343,
+    "tested": 180,
+    "string_stable": 105,
+    "inside_envelope": 17,
+    "valid": 17
+  },
+  "CACC": {
+    "settings": {
+      "h": 1.8,
+      "kp": 0.4,
+      "kv": 0.35,
+      "kff": 0.8
+    },
+    "energy_vs_default_ACC_pct": -1.6453507800836653,
+    "tested": 720,
+    "string_stable": 333,
+    "inside_envelope": 88,
+    "valid": 75
+  }
+}
