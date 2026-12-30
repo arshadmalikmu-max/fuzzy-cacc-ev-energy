@@ -53,7 +53,7 @@ The largest break of the safety bound by the fuzzy follower was 2.1 m, on one tr
 Clone the repository into a folder named `AEV_Q1`, because the notebooks look for that name:
 
 ```bash
-git clone https://github.com/arshadmalikmu-max/fuzzy-cacc-ev-energy/.git AEV_Q1
+git clone https://github.com/arshadmalikmu-max/fuzzy-cacc-ev-energy.git AEV_Q1
 cd AEV_Q1
 pip install -r requirements.txt
 python paper/summary_table.py .     # prints the main results table
@@ -95,7 +95,7 @@ This is the joint work of a research group. Roles follow the CRediT taxonomy.
 
 | Author | Affiliation | Contribution |
 | --- | --- | --- |
-| Muhammad Arshad | The University of Lahore, Pakistan | Conceptualization, methodology, investigation, validation, original draft |
+| Muhammad Arshad ([ORCID](https://orcid.org/0009-0008-9617-2056)) | The University of Lahore, Pakistan | Conceptualization, methodology, investigation, validation, original draft |
 | [Muhammad Ahmad Zia](https://www.ahmadzia.com/) ([research](https://www.ahmadzia.com/research/), [ORCID](https://orcid.org/0000-0002-3208-6246)) | The University of Lahore, Pakistan | Conceptualization, methodology, formal analysis, project administration, original draft |
 | Atif Ikram ([ORCID](https://orcid.org/0000-0003-0784-0558)) | The University of Lahore, Pakistan, and Universiti Malaysia Terengganu, Malaysia | Methodology, software, investigation, data curation, review and editing |
 | Muhammad Naeem | Mälardalen University, Sweden | Supervision, formal analysis, validation, resources, review and editing |
