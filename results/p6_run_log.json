@@ -1,0 +1,74 @@
+[
+  {
+    "time": "2026-12-22 05:01:35",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-22 05:03:05",
+    "step": "1 Files, code and real trips",
+    "status": "DONE",
+    "note": "16 test trips, 91.7 km"
+  },
+  {
+    "time": "2026-12-22 05:03:57",
+    "step": "2 Tuning on the wider grid",
+    "status": "DONE",
+    "note": "ACC {'h': 1.95, 'kp': 1.6, 'kv': 1.4}, CACC {'h': 1.95, 'kp': 0.4, 'kv': 0.35, 'kff': 0.6}, 30 s"
+  },
+  {
+    "time": "2026-12-22 05:04:39",
+    "step": "3 Large test set",
+    "status": "DONE",
+    "note": "200 trips, 1031 km"
+  },
+  {
+    "time": "2026-12-22 05:05:27",
+    "step": "4 Trip sets from other vehicles",
+    "status": "DONE",
+    "note": "17495 trips in the pool; 8 training, 60 selection, 200 final-test trips"
+  },
+  {
+    "time": "2026-12-22 05:05:51",
+    "step": "5a Phase 5 rules reloaded",
+    "status": "DONE",
+    "note": "costs 0.97882, 0.97892, 1.00071, 0.99190"
+  },
+  {
+    "time": "2026-12-22 05:05:58",
+    "step": "5b Phase 5 rule choice repeated",
+    "status": "DONE",
+    "note": "v2_p05_s1"
+  },
+  {
+    "time": "2026-12-22 05:06:03",
+    "step": "5c Phase 5 network reloaded",
+    "status": "DONE",
+    "note": "costs 0.98349, 0.98592, 0.97309, 0.97441; chosen nn_p20_s0"
+  },
+  {
+    "time": "2026-12-22 06:08:09",
+    "step": "6 PPO follower",
+    "status": "DONE",
+    "note": "chosen ppo_w50_s1 (reference); here the rule would choose ppo_w200_s0"
+  },
+  {
+    "time": "2026-12-22 06:13:06",
+    "step": "7 Final test for PPO",
+    "status": "DONE",
+    "note": "74 s"
+  },
+  {
+    "time": "2026-12-22 06:13:30",
+    "step": "8 Findings",
+    "status": "DONE",
+    "note": "PPO saves 3.12% (ideal), 1.74% (10 s outages)"
+  },
+  {
+    "time": "2026-12-22 06:14:37",
+    "step": "9 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

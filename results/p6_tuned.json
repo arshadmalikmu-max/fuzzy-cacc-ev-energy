@@ -1,0 +1,31 @@
+{
+  "ACC": {
+    "settings": {
+      "h": 1.95,
+      "kp": 1.6,
+      "kv": 1.4
+    },
+    "energy_vs_default_ACC_pct": -1.436424076529963,
+    "tested": 294,
+    "valid": 59,
+    "on_grid_edge": [
+      "h",
+      "kp"
+    ]
+  },
+  "CACC": {
+    "settings": {
+      "h": 1.95,
+      "kp": 0.4,
+      "kv": 0.35,
+      "kff": 0.6
+    },
+    "energy_vs_default_ACC_pct": -1.7037198177285995,
+    "tested": 1176,
+    "valid": 192,
+    "on_grid_edge": [
+      "h",
+      "kv"
+    ]
+  }
+}

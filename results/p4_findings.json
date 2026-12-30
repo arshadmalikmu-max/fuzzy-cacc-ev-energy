@@ -1,0 +1,71 @@
+{
+  "large_test_set": {
+    "trips": 200,
+    "fuzzy_ideal": {
+      "ctrl": "FUZZY",
+      "v2v": "ideal",
+      "trips": 200,
+      "trips_break_over_0p5m_pct": 7.000000000000001,
+      "trips_break_over_2m_pct": 1.0,
+      "break_p95_m": 0.6819997283565751,
+      "break_max_m": 5.951386806963374,
+      "upper_break_max_m": 1.4370399299235146,
+      "min_ttc_s": 1.6938575547759849,
+      "collisions": 0,
+      "saving_10_mean": 5.987652597769488,
+      "saving_10_ci_low": 5.7665181486707615,
+      "saving_10_ci_high": 6.2088676646177445,
+      "trips_saving_10_pct": 100.0,
+      "worst_trip_10_pct": 1.789405532650834,
+      "saving_455_mean": 5.934526376408663,
+      "saving_455_ci_low": 5.716730347157521,
+      "saving_455_ci_high": 6.147516436951933,
+      "trips_saving_455_pct": 100.0,
+      "worst_trip_455_pct": 1.6580028670856395
+    },
+    "fuzzy_outage10": {
+      "ctrl": "FUZZY",
+      "v2v": "outage10",
+      "trips": 200,
+      "trips_break_over_0p5m_pct": 4.5,
+      "trips_break_over_2m_pct": 1.0,
+      "break_p95_m": 0.30143763425826836,
+      "break_max_m": 6.564958499112329,
+      "upper_break_max_m": 1.615803748194729,
+      "min_ttc_s": 1.653191588365697,
+      "collisions": 0,
+      "saving_10_mean": 2.7559655137011054,
+      "saving_10_ci_low": 2.6317221785971423,
+      "saving_10_ci_high": 2.8862457834103212,
+      "trips_saving_10_pct": 100.0,
+      "worst_trip_10_pct": 0.6789023240381997,
+      "saving_455_mean": 2.74485863825191,
+      "saving_455_ci_low": 2.620190596451229,
+      "saving_455_ci_high": 2.870721904028852,
+      "trips_saving_455_pct": 100.0,
+      "worst_trip_455_pct": 0.633456475765426
+    }
+  },
+  "training_seeds": {
+    "captured_ideal_min": 65.47776440867668,
+    "captured_ideal_max": 69.28823865340588,
+    "captured_outage10_min": 28.49253490368035,
+    "captured_outage10_max": 31.860268922556017,
+    "worst_safety_break_m_max": 4.772490030966292
+  },
+  "mpc_tuned": {
+    "settings": {
+      "w_g": 0.002,
+      "w_da": 0.1,
+      "margin": 1.5
+    },
+    "cost": 1.0678772015715003,
+    "cost_of_phase3_settings": 1.0683708771252547,
+    "fuzzy_cost": 0.9760332971986184
+  },
+  "collisions": {
+    "main": 0,
+    "large_test_set": 0,
+    "tight": 0
+  }
+}

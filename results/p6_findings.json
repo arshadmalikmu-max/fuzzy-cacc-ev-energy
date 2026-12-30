@@ -1,0 +1,43 @@
+{
+  "chosen_ppo": "ppo_w50_s1",
+  "ppo_source": "reference networks from the test run",
+  "criteria": [
+    {
+      "index": "FUZZY_v2",
+      "F1 energy": true,
+      "F2 safety": false,
+      "F3 robustness": true,
+      "mean saving ideal (%)": 4.51730168194627,
+      "mean saving outage10 (%)": 2.20854155172009,
+      "worst share > 0.5 m (%)": 1.0,
+      "worst break (m)": 2.116523393699829,
+      "collisions": 0
+    },
+    {
+      "index": "NN",
+      "F1 energy": true,
+      "F2 safety": false,
+      "F3 robustness": true,
+      "mean saving ideal (%)": 5.117894856779656,
+      "mean saving outage10 (%)": 2.5124006901666434,
+      "worst share > 0.5 m (%)": 0.5,
+      "worst break (m)": 2.2506197361865183,
+      "collisions": 0
+    },
+    {
+      "index": "PPO",
+      "F1 energy": true,
+      "F2 safety": false,
+      "F3 robustness": true,
+      "mean saving ideal (%)": 3.1159265109096275,
+      "mean saving outage10 (%)": 1.7434368153338462,
+      "worst share > 0.5 m (%)": 6.5,
+      "worst break (m)": 1.9529024239321335,
+      "collisions": 0
+    }
+  ],
+  "collisions": {
+    "main": 0,
+    "final_test": 0
+  }
+}

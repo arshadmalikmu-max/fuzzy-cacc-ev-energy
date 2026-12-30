@@ -1,0 +1,68 @@
+[
+  {
+    "time": "2026-12-21 09:41:03",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-21 09:42:14",
+    "step": "1 Files, code and real trips",
+    "status": "DONE",
+    "note": "16 test trips, 91.7 km"
+  },
+  {
+    "time": "2026-12-21 09:43:39",
+    "step": "2 Tuning on the wider grid",
+    "status": "DONE",
+    "note": "ACC {'h': 1.95, 'kp': 1.6, 'kv': 1.4}, CACC {'h': 1.95, 'kp': 0.4, 'kv': 0.35, 'kff': 0.6}, 31 s"
+  },
+  {
+    "time": "2026-12-21 09:44:06",
+    "step": "3 Large test set",
+    "status": "DONE",
+    "note": "200 trips, 1031 km"
+  },
+  {
+    "time": "2026-12-21 09:46:47",
+    "step": "4 Trip sets from other vehicles",
+    "status": "DONE",
+    "note": "17495 trips in the pool; 8 training, 60 selection, 200 final-test trips"
+  },
+  {
+    "time": "2026-12-21 10:22:50",
+    "step": "5 Fuzzy follower retrained",
+    "status": "DONE",
+    "note": "costs 0.97882, 0.97892, 1.00071, 0.99190"
+  },
+  {
+    "time": "2026-12-21 10:23:25",
+    "step": "6 Rules chosen by safety",
+    "status": "DONE",
+    "note": "v2_p05_s1"
+  },
+  {
+    "time": "2026-12-21 10:57:24",
+    "step": "7 Neural-network follower",
+    "status": "DONE",
+    "note": "costs 0.98349, 0.98592, 0.97309, 0.97441; chosen nn_p20_s0"
+  },
+  {
+    "time": "2026-12-21 11:07:41",
+    "step": "8 Final test",
+    "status": "DONE",
+    "note": "485 s"
+  },
+  {
+    "time": "2026-12-21 11:08:02",
+    "step": "9 Findings and criteria",
+    "status": "DONE",
+    "note": "F1 PASS, F2 FAIL, F3 PASS"
+  },
+  {
+    "time": "2026-12-21 11:08:30",
+    "step": "10 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

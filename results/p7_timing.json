@@ -1,0 +1,12 @@
+{
+  "cpu": {
+    "Model name": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "CPU(s)": "2",
+    "Thread(s) per core": "2"
+  },
+  "fuzzy_us_per_step": 0.07598585050826082,
+  "network_us_per_step": 0.09043499166713366,
+  "mpc_ms_per_plan_median": 0.24902700010898116,
+  "mpc_ms_per_plan_p95_worst": 8.960095000020374,
+  "dp_s_per_run": 4.158640464146932
+}

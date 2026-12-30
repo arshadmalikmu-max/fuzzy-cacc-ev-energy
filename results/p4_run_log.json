@@ -1,0 +1,68 @@
+[
+  {
+    "time": "2026-12-21 05:09:09",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-21 05:10:16",
+    "step": "1 Files, code and real trips",
+    "status": "DONE",
+    "note": "16 test trips, 91.7 km"
+  },
+  {
+    "time": "2026-12-21 05:11:53",
+    "step": "2 Tuning on the wider grid",
+    "status": "DONE",
+    "note": "ACC {'h': 1.95, 'kp': 1.6, 'kv': 1.4}, CACC {'h': 1.95, 'kp': 0.4, 'kv': 0.35, 'kff': 0.6}, 33 s"
+  },
+  {
+    "time": "2026-12-21 05:12:19",
+    "step": "3 Large test set",
+    "status": "DONE",
+    "note": "200 trips, 1031 km"
+  },
+  {
+    "time": "2026-12-21 05:37:38",
+    "step": "4 Six trainings",
+    "status": "DONE",
+    "note": "seed costs 0.97584 to 0.97679"
+  },
+  {
+    "time": "2026-12-21 05:48:04",
+    "step": "5 MPC tuned",
+    "status": "DONE",
+    "note": "{'w_g': 0.002, 'w_da': 0.1, 'margin': 1.5}, cost 1.06788, 569 s"
+  },
+  {
+    "time": "2026-12-21 05:55:36",
+    "step": "6 Cycles and test trips",
+    "status": "DONE",
+    "note": "6000 rows, 206 s"
+  },
+  {
+    "time": "2026-12-21 06:18:08",
+    "step": "7 Large test set",
+    "status": "DONE",
+    "note": "28800 rows, 484 s"
+  },
+  {
+    "time": "2026-12-21 06:25:52",
+    "step": "8 Tight envelope",
+    "status": "DONE",
+    "note": "1080 rows"
+  },
+  {
+    "time": "2026-12-21 06:26:14",
+    "step": "9 Findings",
+    "status": "DONE",
+    "note": ""
+  },
+  {
+    "time": "2026-12-21 06:28:26",
+    "step": "10 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]

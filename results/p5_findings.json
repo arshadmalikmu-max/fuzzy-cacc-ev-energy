@@ -1,0 +1,28 @@
+{
+  "chosen_rules": "v2_p05_s1",
+  "chosen_network": "nn_p20_s0",
+  "criteria_on_final_test": {
+    "F1 energy: mean saving at least 3% with ideal V2V and a saving on at least 95% of trips": {
+      "passed": true,
+      "mean_saving_pct": 4.51730168194627,
+      "trips_saving_pct": 100.0
+    },
+    "F2 safety: at most 2% of trips more than 0.5 m below the safety bound, none more than 2 m, no collision": {
+      "passed": false,
+      "worst_share_over_0p5m_pct": 1.0,
+      "worst_share_over_2m_pct": 0.5,
+      "worst_break_m": 2.116523393699829,
+      "min_ttc_s": 2.4836001483904053,
+      "collisions": 0
+    },
+    "F3 robustness: saves energy on at least 95% of trips under 10 s outages": {
+      "passed": true,
+      "trips_saving_pct": 99.5,
+      "mean_saving_pct": 2.20854155172009
+    }
+  },
+  "collisions": {
+    "main": 0,
+    "final_test": 0
+  }
+}

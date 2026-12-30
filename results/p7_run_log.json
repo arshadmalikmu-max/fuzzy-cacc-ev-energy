@@ -1,0 +1,152 @@
+[
+  {
+    "time": "2026-12-26 04:13:25",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-26 04:14:12",
+    "step": "1 Files, code and real trips",
+    "status": "DONE",
+    "note": "16 test trips, 91.7 km"
+  },
+  {
+    "time": "2026-12-26 04:15:05",
+    "step": "2 Tuning on the wider grid",
+    "status": "DONE",
+    "note": "ACC {'h': 1.95, 'kp': 1.6, 'kv': 1.4}, CACC {'h': 1.95, 'kp': 0.4, 'kv': 0.35, 'kff': 0.6}, 33 s"
+  },
+  {
+    "time": "2026-12-26 04:15:30",
+    "step": "3 Large test set",
+    "status": "DONE",
+    "note": "200 trips, 1031 km"
+  },
+  {
+    "time": "2026-12-26 04:16:01",
+    "step": "4 Trip sets from other vehicles",
+    "status": "DONE",
+    "note": "17495 trips in the pool; 8 training, 60 selection, 200 final-test trips"
+  },
+  {
+    "time": "2026-12-26 04:16:24",
+    "step": "5a Phase 5 rules reloaded",
+    "status": "DONE",
+    "note": "costs 0.97882, 0.97892, 1.00071, 0.99190"
+  },
+  {
+    "time": "2026-12-26 04:16:29",
+    "step": "5b Phase 5 rule choice repeated",
+    "status": "DONE",
+    "note": "v2_p05_s1"
+  },
+  {
+    "time": "2026-12-26 04:16:37",
+    "step": "5c Phase 5 network reloaded",
+    "status": "DONE",
+    "note": "costs 0.98349, 0.98592, 0.97309, 0.97441; chosen nn_p20_s0"
+  },
+  {
+    "time": "2026-12-26 05:40:31",
+    "step": "6 MPC retuned",
+    "status": "DONE",
+    "note": "mpc_22 {'w_g': 0.002, 'w_da': 0.1, 'margin': 3.0, 'fallback_h': 1.75}, 5008 s"
+  },
+  {
+    "time": "2026-12-26 06:14:01",
+    "step": "7 Three-input network",
+    "status": "DONE",
+    "note": "nn3_p05_s1, 1693 s"
+  },
+  {
+    "time": "2026-12-26 07:33:49",
+    "step": "8 Final test",
+    "status": "DONE",
+    "note": "18144 rows, 4765 s"
+  },
+  {
+    "time": "2026-12-26 07:40:14",
+    "step": "9 Findings",
+    "status": "DONE",
+    "note": ""
+  },
+  {
+    "time": "2026-12-26 09:18:10",
+    "step": "0 Drive and setup",
+    "status": "DONE",
+    "note": "run by Muhammad Arshad"
+  },
+  {
+    "time": "2026-12-26 09:19:07",
+    "step": "1 Files, code and real trips",
+    "status": "DONE",
+    "note": "16 test trips, 91.7 km"
+  },
+  {
+    "time": "2026-12-26 09:19:59",
+    "step": "2 Tuning on the wider grid",
+    "status": "DONE",
+    "note": "ACC {'h': 1.95, 'kp': 1.6, 'kv': 1.4}, CACC {'h': 1.95, 'kp': 0.4, 'kv': 0.35, 'kff': 0.6}, 34 s"
+  },
+  {
+    "time": "2026-12-26 09:20:11",
+    "step": "3 Large test set",
+    "status": "DONE",
+    "note": "200 trips, 1031 km"
+  },
+  {
+    "time": "2026-12-26 09:20:26",
+    "step": "4 Trip sets from other vehicles",
+    "status": "DONE",
+    "note": "17495 trips in the pool; 8 training, 60 selection, 200 final-test trips"
+  },
+  {
+    "time": "2026-12-26 09:20:32",
+    "step": "5a Phase 5 rules reloaded",
+    "status": "DONE",
+    "note": "costs 0.97882, 0.97892, 1.00071, 0.99190"
+  },
+  {
+    "time": "2026-12-26 09:20:38",
+    "step": "5b Phase 5 rule choice repeated",
+    "status": "DONE",
+    "note": "v2_p05_s1"
+  },
+  {
+    "time": "2026-12-26 09:20:44",
+    "step": "5c Phase 5 network reloaded",
+    "status": "DONE",
+    "note": "costs 0.98349, 0.98592, 0.97309, 0.97441; chosen nn_p20_s0"
+  },
+  {
+    "time": "2026-12-26 09:20:45",
+    "step": "6 MPC retuned",
+    "status": "DONE",
+    "note": "mpc_22 {'w_g': 0.002, 'w_da': 0.1, 'margin': 3.0, 'fallback_h': 1.75}, 1 s"
+  },
+  {
+    "time": "2026-12-26 09:20:57",
+    "step": "7 Three-input network",
+    "status": "DONE",
+    "note": "nn3_p05_s1, 5 s"
+  },
+  {
+    "time": "2026-12-26 09:21:02",
+    "step": "8 Final test",
+    "status": "DONE",
+    "note": "18144 rows, 1 s"
+  },
+  {
+    "time": "2026-12-26 09:22:34",
+    "step": "9 Findings",
+    "status": "DONE",
+    "note": ""
+  },
+  {
+    "time": "2026-12-26 09:22:42",
+    "step": "10 Report",
+    "status": "DONE",
+    "note": ""
+  }
+]
